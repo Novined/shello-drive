@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — Shello Drive</title>
+<style>
+:root{color-scheme:light dark;--bg:#f8fafc;--text:#162235;--muted:#415470;--line:#d7e1ee;--link:#234cbd}
+@media(prefers-color-scheme:dark){:root{--bg:#111a29;--text:#edf3fc;--muted:#c0cee2;--line:#34445d;--link:#a9c3ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.65 system-ui,sans-serif}
+header,main{width:min(100% - 2.5rem,44rem);margin-inline:auto}
+header{padding-block:1.25rem;border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:.45rem 1.2rem}
+a{color:var(--link);text-underline-offset:.18em}a:focus-visible{outline:2px solid currentColor;outline-offset:.25rem}
+[aria-current=page]{color:var(--text);font-weight:650}
+main{padding-block:2.5rem 3.5rem}
+h1,h2{line-height:1.2;overflow-wrap:break-word}h1{font-size:clamp(2rem,7vw,3.2rem);margin:0 0 1.2rem;letter-spacing:-.025em}
+h2{font-size:1.3rem;margin:2rem 0 .55rem}p{margin:0 0 1rem}
+.lead{font-size:1.25rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><nav aria-label="Разделы сайта">
+<a href="index.html">Shello Drive</a>
+<a href="privacy.html" aria-current="page">Конфиденциальность</a>
+<a href="terms.html">Условия</a>
+</nav></header>
+<main>
+<h1>Политика конфиденциальности</h1>
+<h2>Какие данные использует приложение</h2>
+<p>Для подключения Shello Drive получает через Google имя, адрес почты и идентификатор аккаунта, если Google его предоставляет. Приложение использует метаданные Google Диска — имена, идентификаторы, структуру папок, размеры, даты, версии, ссылки и права на операции — чтобы показать файлы и синхронизировать изменения. Содержимое загружается при открытии или по запросу офлайн-доступа. Если разрешена запись, новые файлы, изменения и команды перемещения в корзину передаются в Google Диск по API.</p>
+<h2>Что сохраняется на Mac</h2>
+<p>Связка ключей macOS хранит конфигурацию OAuth-клиента, токены и данные подключённого аккаунта. Приложение и расширение File Provider обмениваются учётными данными локально. File Provider хранит метаданные и скачанные копии. В локальных данных приложения также сохраняются настройки папки, состояние офлайн-доступа, сведения для синхронизации и, при необходимости, копии изменённых экспортов для восстановления. Ошибки могут попасть в системный журнал и диагностические отчёты macOS.</p>
+<h2>Куда передаются данные</h2>
+<p>Для входа приложение открывает страницу Google в браузере и получает результат через локальное соединение на Mac. Для работы с диском приложение обращается к Google Drive API напрямую. Обработка данных Диска для перечисленных функций выполняется на Mac и в сервисах Google. Системные действия могут передать путь в Finder или Shello, открыть ссылку в браузере либо поместить её в буфер обмена macOS. Сайт состоит из статических страниц без форм, скриптов и аналитики приложения. При открытии страниц на GitHub Pages запрос на получение страницы обрабатывает GitHub.</p>
+<h2>Как отключить доступ</h2>
+<p>Команда «Выйти из аккаунта…» отключает папку и удаляет сохранённые токены приложения. При отключении macOS может сохранить локальные изменения, которые ещё не отправлены в Google. Служебные данные, диагностические журналы, копии для восстановления и файлы, скопированные в другие папки, могут оставаться на Mac. Чтобы отозвать разрешение Google, удалите доступ приложения в списке сторонних подключений своего аккаунта Google. При отзыве локальные копии могут оставаться доступными.</p>
+</main>
+</body>
+</html>

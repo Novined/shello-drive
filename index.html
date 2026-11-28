@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shello Drive</title>
+<style>
+:root{color-scheme:light dark;--bg:#f8fafc;--text:#162235;--muted:#415470;--line:#d7e1ee;--link:#234cbd}
+@media(prefers-color-scheme:dark){:root{--bg:#111a29;--text:#edf3fc;--muted:#c0cee2;--line:#34445d;--link:#a9c3ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.65 system-ui,sans-serif}
+header,main{width:min(100% - 2.5rem,44rem);margin-inline:auto}
+header{padding-block:1.25rem;border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:.45rem 1.2rem}
+a{color:var(--link);text-underline-offset:.18em}a:focus-visible{outline:2px solid currentColor;outline-offset:.25rem}
+[aria-current=page]{color:var(--text);font-weight:650}
+main{padding-block:2.5rem 3.5rem}
+h1,h2{line-height:1.2;overflow-wrap:break-word}h1{font-size:clamp(2rem,7vw,3.2rem);margin:0 0 1.2rem;letter-spacing:-.025em}
+h2{font-size:1.3rem;margin:2rem 0 .55rem}p{margin:0 0 1rem}
+.lead{font-size:1.25rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><nav aria-label="Разделы сайта">
+<a href="index.html" aria-current="page">Shello Drive</a>
+<a href="privacy.html">Конфиденциальность</a>
+<a href="terms.html">Условия</a>
+</nav></header>
+<main>
+<h1>Shello Drive</h1>
+<p class="lead">Google Диск в Finder и Shello</p>
+<p>Shello Drive — приложение для личного использования на Mac. Оно показывает папки и файлы подключённого Google Диска через File Provider macOS и загружает содержимое при открытии или по команде офлайн-доступа.</p>
+<h2>Зачем нужен доступ к Google Диску</h2>
+<p>Доступ нужен, чтобы показать содержимое диска, скачать выбранные файлы, открыть Google Документы в браузере и скопировать ссылки. Если разрешена запись, приложение также отправляет в Google Диск поддерживаемые изменения файлов и папок.</p>
+</main>
+</body>
+</html>
